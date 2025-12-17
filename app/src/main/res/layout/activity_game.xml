@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/swipeRefreshLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <androidx.appcompat.widget.Toolbar
+                android:id="@+id/toolbar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:title="Game Activity"
+                android:background="#191970" />
+
+            <EditText
+                android:id="@+id/editText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter username" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btn_invite"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Enviar Invitación"
+                    app:backgroundTint="#191970"/>
+
+                <Button
+                    android:id="@+id/btn_perfil"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentBottom="true"
+                    android:layout_centerInParent="true"
+                    android:text="Mi Perfil"
+                    app:backgroundTint="#191970"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <EditText
+                    android:id="@+id/editText1"
+                    android:padding="8dp"
+                    android:layout_width="291dp"
+                    android:layout_height="wrap_content"
+                    android:hint="Buscar partida(Usuario rival)" />
+
+                <Button
+                    android:id="@+id/buscar"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentBottom="true"
+                    android:padding="8dp"
+                    android:text="Buscar"
+                    app:backgroundTint="#191970"/>
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/textViewActiveTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Juegos Activos"
+                android:textStyle="bold"
+                android:padding="8dp"
+                android:textSize="18sp"
+                android:gravity="center"/>
+
+            <ListView
+                android:id="@+id/listViewActiveGames"
+                android:layout_width="match_parent"
+                android:layout_height="179dp"
+                android:dividerHeight="1dp" />
+
+            <TextView
+                android:id="@+id/textViewInactiveTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Juegos Inactivos"
+                android:textStyle="bold"
+                android:padding="8dp"
+                android:textSize="18sp"
+                android:gravity="center"/>
+
+            <ListView
+                android:id="@+id/listViewInactiveGames"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:dividerHeight="1dp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
